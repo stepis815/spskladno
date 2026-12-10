@@ -52,6 +52,4 @@ print(text[::-1])
 
 """
 
-platne_mince = [1,2,5,10,20,50]
-
-soucet
+slovnik = {"Anna": 18,"Petr": 12,}

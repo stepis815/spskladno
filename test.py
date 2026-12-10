@@ -1,6 +1,8 @@
 
 
 
+
+
 for cislo in range(1, 50):
     if cislo%3 == 0:
         print("Fizz")
@@ -10,4 +12,5 @@ for cislo in range(1, 50):
         break
     else:
         print(cislo)
+
 
